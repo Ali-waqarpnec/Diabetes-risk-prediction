@@ -35,7 +35,7 @@ ax.axis('off')
 hero = patches.FancyBboxPatch((3, 76), 94, 20, boxstyle="round,pad=1,rounding_size=1.5",
                              facecolor=C_SURFACE, edgecolor=C_BORDER, linewidth=1.5)
 ax.add_patch(hero)
-ax.text(6, 90, "DiabeCare AI: Clinical Decision Support & Digital Twin", 
+ax.text(6, 90, "Diabetes Risk Prediction AI: Clinical Decision Support & Digital Twin", 
         fontsize=16, fontweight='bold', color=C_PRIMARY)
 ax.text(6, 84, "CDC NHANES-Calibrated Extreme Gradient Boosting (XGBoost) Model with 90-Day Metabolic Twin Progression", 
         fontsize=9, color=C_TEXT_MUTED)

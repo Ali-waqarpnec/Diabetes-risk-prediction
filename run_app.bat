@@ -1,9 +1,9 @@
 @echo off
-title DiabeCare AI - Local Server
+title Diabetes Risk Prediction AI - Local Server
 cd /d "%~dp0"
 
 echo ===================================================
-echo Starting DiabeCare AI: Clinical Risk Assessment App
+echo Starting Diabetes Risk Prediction AI: Clinical Risk Assessment App
 echo ===================================================
 echo.
 

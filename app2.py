@@ -19,7 +19,7 @@ from reportlab.lib.enums import TA_CENTER, TA_LEFT
 # PAGE CONFIGURATION
 # ==========================================================
 st.set_page_config(
-    page_title="DiabeCare AI: Clinical Decision Support & Digital Twin",
+    page_title="Diabetes Risk Prediction AI: Clinical Decision Support & Digital Twin",
     page_icon="🩺",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -267,7 +267,7 @@ model, scaler = load_ml_assets()
 st.markdown(f"""
 <div class="hero-container">
     <span class="status-badge">● CLINICAL ENGINE ACTIVE</span>
-    <h1 class="hero-title">🩺 DiabeCare AI: Clinical Decision Support & Digital Twin</h1>
+    <h1 class="hero-title">🩺 Diabetes Risk Prediction AI: Clinical Decision Support & Digital Twin</h1>
     <p class="hero-subtitle">CDC NHANES-Calibrated Extreme Gradient Boosting (XGBoost) Model with 90-Day Metabolic Twin Progression Simulation</p>
 </div>
 """, unsafe_allow_html=True)
@@ -689,7 +689,7 @@ def generate_pdf_report(p_name, p_date, p_data, p_class, p_probs, p_hba1c, g_non
     
     story = []
     
-    story.append(Paragraph("DiabeCare AI: Clinical Decision Support Consultation Report", title_style))
+    story.append(Paragraph("Diabetes Risk Prediction AI: Clinical Decision Support Consultation Report", title_style))
     story.append(Paragraph(f"Confidential Patient Assessment &bull; Patient: <b>{p_name}</b> &bull; Date: {p_date}", sub_style))
     story.append(Spacer(1, 10))
     
@@ -772,7 +772,7 @@ pdf_bytes = generate_pdf_report(
 )
 
 clean_name = "".join(c for c in patient_name if c.isalnum() or c in (' ', '_', '-')).strip().replace(' ', '_')
-pdf_filename = f"DiabeCare_Report_{clean_name}.pdf" if clean_name else f"DiabeCare_Report_Age{age}_Gluc{glucose}.pdf"
+pdf_filename = f"Diabetes Risk Prediction_Report_{clean_name}.pdf" if clean_name else f"Diabetes Risk Prediction_Report_Age{age}_Gluc{glucose}.pdf"
 
 st.download_button(
     label=f"📄 Download Official Consultation Report for {patient_name} (PDF)",
@@ -783,5 +783,5 @@ st.download_button(
 )
 
 st.markdown(f"<p style='text-align:center; color:{COLOR_TEXT_MUTED}; font-size:0.75rem; margin-top:20px;'>"
-            f"DiabeCare AI Decision Support System • Academic & Clinical Research • Dr. Sir Hajji Prof. Rizwan Lab"
+            f"Diabetes Risk Prediction AI Decision Support System • Academic & Clinical Research • Dr. Sir Hajji Prof. Rizwan Lab"
             f"</p>", unsafe_allow_html=True)

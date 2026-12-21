@@ -3,7 +3,7 @@
 ---
 
 **Project Title:**  
-# DiabeCare AI: Clinical Decision Support & Digital Twin System  
+# Diabetes Risk Prediction AI: Clinical Decision Support & Digital Twin System  
 ### An In-Silico Metabolic Progression & Risk Stratification Framework
 
 **Group Members:**  
@@ -53,10 +53,10 @@ November 2026
 
 ## 1. TITLE OF THE PROJECT
 
-**Official Project Title:** **DiabeCare AI: Clinical Decision Support & Digital Twin System**  
+**Official Project Title:** **Diabetes Risk Prediction AI: Clinical Decision Support & Digital Twin System**  
 
 **Executive Summary:**  
-DiabeCare AI is an end-to-end clinical machine learning and physiological modeling system designed to classify multivariable diabetes risk (Normal, Prediabetes, Diabetes) using non-invasive demographic, lifestyle, and biochemical markers derived from the CDC NHANES survey. Moving beyond static classification, the platform features a dynamic in-silico Digital Twin engine that simulates 90-day metabolic disease progression and therapeutic recovery across three clinical pathways, while programmatically generating structured, patient-specific consultation reports.
+Diabetes Risk Prediction AI is an end-to-end clinical machine learning and physiological modeling system designed to classify multivariable diabetes risk (Normal, Prediabetes, Diabetes) using non-invasive demographic, lifestyle, and biochemical markers derived from the CDC NHANES survey. Moving beyond static classification, the platform features a dynamic in-silico Digital Twin engine that simulates 90-day metabolic disease progression and therapeutic recovery across three clinical pathways, while programmatically generating structured, patient-specific consultation reports.
 
 ---
 
@@ -66,7 +66,7 @@ Diabetes Mellitus represents one of the fastest-growing global chronic health cr
 
 Furthermore, conventional machine learning applications in diabetology operate as static "one-time" classifiers. While they may output a point-in-time diagnosis (e.g., "Positive" or "Negative"), they fail to communicate physiological trajectories, longitudinal disease evolution, or the tangible benefits of early clinical intervention to the patient.
 
-**DiabeCare AI** resolves these limitations through a unified, accessible, and mathematically rigorous architecture. Built using real-world epidemiological data from the **U.S. Centers for Disease Control and Prevention (CDC) National Health and Nutrition Examination Survey (NHANES)**, the platform harmonizes demographic, physical activity, blood pressure, and lipid markers. Crucially, the system enforces **zero target leakage** by excluding $\text{HbA1c}$ from the input feature vector. 
+**Diabetes Risk Prediction AI** resolves these limitations through a unified, accessible, and mathematically rigorous architecture. Built using real-world epidemiological data from the **U.S. Centers for Disease Control and Prevention (CDC) National Health and Nutrition Examination Survey (NHANES)**, the platform harmonizes demographic, physical activity, blood pressure, and lipid markers. Crucially, the system enforces **zero target leakage** by excluding $\text{HbA1c}$ from the input feature vector. 
 
 Inside the interactive web interface, tabular gradient-boosted decision trees (`XGBoost`) integrate with a mathematical digital twin progression model and an automated clinical narrative synthesis engine (`ReportLab`). The resulting platform provides clinicians and patients with immediate risk stratification, an intuitive metabolic severity gauge, comparative 90-day glycemic trend visualizations under distinct intervention scenarios, and exportable medical consultation documentation.
 
@@ -93,7 +93,7 @@ Manual and reactive screening for diabetes suffers from significant institutiona
 3. **Lack of Patient-Facing Prognostic Trajectories:** A static diagnostic label (e.g., "Prediabetes") frequently fails to motivate behavioral change. Patients lack an intuitive understanding of how continuous physical inactivity or elevated BMI will compound over time versus the quantifiable recovery achieved through modest lifestyle modifications or metformin therapy.
 4. **Fragmented Reporting Workflows:** Most diagnostic machine learning pipelines exist purely in code or isolated terminal notebooks. They lack the translation to clinician-friendly dashboards capable of producing standardized, archivable documentation for patient records.
 
-DiabeCare AI addresses these challenges directly by providing an accessible, leakage-free, and prognostically rich clinical decision-support ecosystem.
+Diabetes Risk Prediction AI addresses these challenges directly by providing an accessible, leakage-free, and prognostically rich clinical decision-support ecosystem.
 
 ---
 
@@ -101,7 +101,7 @@ DiabeCare AI addresses these challenges directly by providing an accessible, lea
 
 ### 5.1 System Architecture
 
-The DiabeCare AI architecture follows a decoupled, modular design divided into three major operational layers: Data Engineering, Model Training & Serialization, and Interactive Clinical Inference.
+The Diabetes Risk Prediction AI architecture follows a decoupled, modular design divided into three major operational layers: Data Engineering, Model Training & Serialization, and Interactive Clinical Inference.
 
 ```mermaid
 flowchart TD
@@ -179,7 +179,7 @@ The production ETL script ([dataset_builder_final.py](file:///d:/Downloads/Machi
 ### 5.3 Feature Engineering & Selection
 
 #### A. Friedewald LDL Approximation
-Direct LDL measurements are frequently omitted in standard lipid screenings due to high laboratory assay costs. DiabeCare AI programmatically reconstructs serum LDL using the established clinical Friedewald equation:
+Direct LDL measurements are frequently omitted in standard lipid screenings due to high laboratory assay costs. Diabetes Risk Prediction AI programmatically reconstructs serum LDL using the established clinical Friedewald equation:
 $$\text{LDL} = \text{Cholesterol} - \text{HDL} - \left(\frac{\text{Triglycerides}}{5}\right)$$
 
 #### B. Complete Target Leakage Isolation
@@ -379,7 +379,7 @@ The user is presented with six synchronized clinical output modules upon adjusti
 ## 8. CONCLUSION & FUTURE WORK
 
 ### Conclusion
-DiabeCare AI successfully demonstrates the synthesis of modern machine learning, physiological modeling, and accessible software engineering to address chronic disease management. By leveraging **12,122 CDC NHANES patient records**, the system achieves an overall accuracy of **79.34%**, an **F1-macro score of 75.89%**, and an **ROC-AUC of 90.09%** across three diabetes stages without committing target leakage. 
+Diabetes Risk Prediction AI successfully demonstrates the synthesis of modern machine learning, physiological modeling, and accessible software engineering to address chronic disease management. By leveraging **12,122 CDC NHANES patient records**, the system achieves an overall accuracy of **79.34%**, an **F1-macro score of 75.89%**, and an **ROC-AUC of 90.09%** across three diabetes stages without committing target leakage. 
 
 The integration of an in-silico **90-Day Digital Twin Simulation** bridges the gap between static diagnostic classification and dynamic patient prognosis, visually illustrating the tangible benefits of early lifestyle modifications and pharmacological intervention. Delivered through an intuitive, clinician-tailored Streamlit interface with automated PDF generation, the project presents a viable blueprint for modern clinical decision support.
 
@@ -397,7 +397,7 @@ The integration of an in-silico **90-Day Digital Twin Simulation** bridges the g
 
 ### Figure 1: Clinical Command Center Dashboard & Active Patient Banner
 ![Dashboard Overview Placeholder](screenshots/dashboard_overview.png)  
-*Figure 1: Full overview of the DiabeCare AI dashboard featuring the Warm Alabaster theme, Active Patient Consultation Banner (`👤 Michael Vance`), and side-by-side diagnostic cards.*
+*Figure 1: Full overview of the Diabetes Risk Prediction AI dashboard featuring the Warm Alabaster theme, Active Patient Consultation Banner (`👤 Michael Vance`), and side-by-side diagnostic cards.*
 
 ---
 

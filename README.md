@@ -1,9 +1,9 @@
-# 🩺 DiabeCare AI — Clinical Risk Assessment & Digital Twin System
+# 🩺 Diabetes Risk Prediction AI — Clinical Risk Assessment & Digital Twin System
 
 > **An In-Silico Metabolic Progression & Multiclass Diabetes Risk Stratification Framework**  
 > Powered by Machine Learning, CDC NHANES Epidemiological Data, and 90-Day Digital Twin Glycemic Trajectory Simulation.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://diabecare-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://Diabetes Risk Prediction-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-1.7+-EB4224?logo=xgboost&logoColor=white)](https://xgboost.readthedocs.io/)
 [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.3+-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
@@ -14,13 +14,13 @@
 ## 🌐 Live Web Application
 
 Experience the full interactive clinical decision-support platform live in your browser:  
-👉 **[https://diabecare-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/](https://diabecare-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/)**
+👉 **[https://Diabetes Risk Prediction-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/](https://Diabetes Risk Prediction-ai-ljj2xuxftx5ahzetpfzkwj.streamlit.app/)**
 
 ---
 
 ## 📌 Executive Summary
 
-**DiabeCare AI** is an end-to-end Machine Learning and Digital Twin clinical decision-support system (CDSS). Rather than treating diabetes screening as a static black-box prediction, DiabeCare AI bridges retrospective diagnostic stratification with forward-looking metabolic simulation.
+**Diabetes Risk Prediction AI** is an end-to-end Machine Learning and Digital Twin clinical decision-support system (CDSS). Rather than treating diabetes screening as a static black-box prediction, Diabetes Risk Prediction AI bridges retrospective diagnostic stratification with forward-looking metabolic simulation.
 
 Trained on **12,122 multi-cycle patient records** from the **U.S. Centers for Disease Control and Prevention (CDC) NHANES** database, the system:
 1. **Stratifies Diabetes Risk** into three clinical classes (**Normal**, **Prediabetes**, **Diabetes**) using routine clinical biomarkers without requiring invasive lab tests.
@@ -90,7 +90,7 @@ Trained on **12,122 multi-cycle patient records** from the **U.S. Centers for Di
 ## 🧠 Machine Learning Pipeline & Performance
 
 ### Clinical Target Leakage Isolation
-In routine clinical practice, laboratory HbA1c is diagnostic for diabetes. Training an ML model that consumes HbA1c to predict diabetes creates **circular data leakage**, yielding artificially high accuracy that fails in real-world triage when HbA1c is unavailable. DiabeCare AI **completely withholds HbA1c** from the training predictors, forcing the model to infer metabolic dysfunction purely from standard physiological and lipid indicators.
+In routine clinical practice, laboratory HbA1c is diagnostic for diabetes. Training an ML model that consumes HbA1c to predict diabetes creates **circular data leakage**, yielding artificially high accuracy that fails in real-world triage when HbA1c is unavailable. Diabetes Risk Prediction AI **completely withholds HbA1c** from the training predictors, forcing the model to infer metabolic dysfunction purely from standard physiological and lipid indicators.
 
 ### 10-Dimensional Clinical Feature Vector
 
@@ -139,7 +139,7 @@ In routine clinical practice, laboratory HbA1c is diagnostic for diabetes. Train
 ## 📂 Project Architecture & Repository Structure
 
 ```text
-DiabeCare-AI/
+Diabetes Risk Prediction-AI/
 ├── .streamlit/
 │   └── config.toml                  # Streamlit server & UI theme configuration
 ├── nhanes/                          # Raw CDC NHANES multi-cycle .xpt archives
@@ -182,8 +182,8 @@ DiabeCare-AI/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/ShahjahanVighio/DiabeCare-AI.git
-cd DiabeCare-AI
+git clone https://github.com/ShahjahanVighio/Diabetes Risk Prediction-AI.git
+cd Diabetes Risk Prediction-AI
 ```
 
 ### 2. Create and Activate Virtual Environment
@@ -236,7 +236,7 @@ joblib>=1.3.0
 
 ## 👥 Contributors & Acknowledgments
 
-- **Developed By**: DiabeCare AI Research & Engineering Team
+- **Developed By**: Diabetes Risk Prediction AI Research & Engineering Team
 - **Epidemiological Data**: Centers for Disease Control and Prevention (CDC) — National Health and Nutrition Examination Survey (NHANES).
 - **Clinical Guidelines**: American Diabetes Association (ADA) Standards of Care in Diabetes.
 

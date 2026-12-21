@@ -10,7 +10,7 @@ import joblib
 # PAGE CONFIG
 # ==========================================================
 st.set_page_config(
-    page_title="DiabeCare AI: Clinical Risk Assessment System",
+    page_title="Diabetes Risk Prediction AI: Clinical Risk Assessment System",
     page_icon="🩺",
     layout="wide"
 )
@@ -76,7 +76,7 @@ model = load_prediction_model()
 # ==========================================================
 # TITLE
 # ==========================================================
-st.title("🩺 DiabeCare AI — Clinical Risk Assessment System")
+st.title("🩺 Diabetes Risk Prediction AI — Clinical Risk Assessment System")
 st.write("Enter patient data to predict diabetes risk and simulate future trends.")
 
 # ==========================================================
@@ -231,4 +231,4 @@ st.pyplot(fig2)
 # ==========================================================
 # FINAL MESSAGE
 # ==========================================================
-st.success("✅ DiabeCare AI: Clinical Risk Assessment System Completed Successfully")
+st.success("✅ Diabetes Risk Prediction AI: Clinical Risk Assessment System Completed Successfully")
